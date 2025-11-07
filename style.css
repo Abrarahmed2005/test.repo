@@ -1,0 +1,11 @@
+.navbar li {
+  float: left;
+  border-right: 1px solid #bbbbbb;
+  margin: 5px;
+  display: block;
+  list-style-type: none;
+}
+form{
+    padding-top: 10px;
+    margin-left: 0%;
+}
